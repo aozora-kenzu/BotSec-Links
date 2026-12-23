@@ -52,11 +52,8 @@ body {
 
 .avatar {
   width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   margin-bottom: 16px;
 }
 
