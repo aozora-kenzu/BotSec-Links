@@ -194,11 +194,38 @@ a.chip:hover {
 
 .footer {
   margin-top: 40px;
+  text-align: center;
+  animation: rise 0.5s ease 0.35s both;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 22px;
+  margin-bottom: 14px;
+}
+
+.contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact a:hover,
+.contact a:focus-visible {
+  color: var(--accent);
+}
+
+.team {
   color: var(--muted);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  animation: rise 0.5s ease 0.35s both;
 }
 
 @keyframes rise {
