@@ -1,0 +1,15 @@
+# Changelog
+
+## [1.0.0] - 2026-12-23
+
+### Added
+- Static link-in-bio page for Aozora Kenzu (AKZ Team): logo, name, bio,
+  and six link buttons (Download Apps, GitHub, Website, Temp Mail,
+  My IP, Cronjob) with Hugeicons Stroke Rounded icons.
+- GitHub Dark theme with IoskeleyMono, mobile-first centered column,
+  hover states, and a gentle staggered entrance animation
+  (disabled under `prefers-reduced-motion`).
+- SEO/meta: title, description, canonical, Open Graph and Twitter cards.
+- Relative asset paths and no `CNAME`, ready for staging on
+  aozora-kenzu.github.io/BotSec-Links/ before the custom domain
+  links.botsec.dev is wired up.
