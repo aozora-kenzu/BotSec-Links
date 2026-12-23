@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.0] - 2026-12-23
+
+### Changed
+- Custom domain live at akzteam.com (CNAME file added; canonical and
+  Open Graph metadata point to https://akzteam.com/).
+- Header now mirrors the GitHub profile: profile photo with circular
+  ring, tagline, botsec.dev + Kolaka chips, tech badges, and an intro
+  covering portable apps, websites, and APIs (no view counters).
+- botsec.dev link relabeled from "Website" to "BotSec API".
+
 ## [1.0.0] - 2026-12-23
 
 ### Added
