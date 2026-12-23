@@ -52,8 +52,11 @@ body {
 
 .avatar {
   width: 96px;
-  height: auto;
-  object-fit: contain;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  object-fit: cover;
   margin-bottom: 16px;
 }
 
@@ -61,13 +64,72 @@ h1 {
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: 0.01em;
-  margin-bottom: 8px;
+  margin-bottom: 14px;
 }
 
-.bio {
-  color: var(--muted);
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+
+.tagline {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.chip {
+  background: var(--surface-hover);
+  color: var(--text);
+  font-size: 0.8rem;
+  padding: 5px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+a.chip:hover {
+  color: var(--accent);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.badge {
+  background: var(--badge, var(--surface-hover));
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.intro {
+  color: var(--text);
   font-size: 0.875rem;
-  line-height: 1.5;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.intro code {
+  background: var(--surface-hover);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.85em;
 }
 
 .links {
