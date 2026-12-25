@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- Donate link button (Sociabuzz) after the six existing links.
+
 ## [1.1.0] - 2026-12-23
 
 ### Changed

@@ -13,6 +13,7 @@ Stroke Rounded icons.
 4. Temp Mail — https://temp.botsec.dev
 5. My IP — https://myip.botsec.dev
 6. Cronjob — https://cronjob.botsec.dev
+7. Donate — https://sociabuzz.com/akz_team/tribe
 
 To edit the list, change the `<a class="link-btn">` blocks in `index.html`
 and push; GitHub Pages redeploys automatically.
