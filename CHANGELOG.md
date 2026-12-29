@@ -5,6 +5,10 @@
 ### Added
 - Donate link button (Sociabuzz) after the six existing links.
 
+### Changed
+- Custom domain moved from akzteam.com to akzhub.dev (CNAME file,
+  canonical and Open Graph metadata updated).
+
 ## [1.1.0] - 2026-12-23
 
 ### Changed

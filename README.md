@@ -43,24 +43,18 @@ directly from the branch — no build step and no workflow needed.
 All asset paths are relative, so the page works both under the
 `/BotSec-Links/` subpath and at a domain root.
 
-## Custom domain (later, owner's decision)
+## Custom domain
 
-The intended production domain is `links.botsec.dev`. It is **not** wired up
-yet — there is deliberately no `CNAME` file in this package, so the
-github.io staging URL does not redirect anywhere.
+The production domain is **akzhub.dev** (moved from akzteam.com on
+2026-12-30). The `CNAME` file in the repository root contains
+`akzhub.dev`, Cloudflare holds four apex A records pointing at the
+GitHub Pages IPs plus a `www` CNAME to `aozora-kenzu.github.io`, all
+**DNS only** (grey cloud) so GitHub can issue the HTTPS certificate,
+and **Settings → Pages → Custom domain** is set to `akzhub.dev` with
+**Enforce HTTPS** on.
 
-When ready to go live on the real domain:
-
-1. Add a `CNAME` file to the repository root containing one line:
-   `links.botsec.dev`
-2. In Cloudflare, create exactly one new record:
-   `links` — CNAME → `aozora-kenzu.github.io`, **DNS only** (grey cloud),
-   so GitHub can issue the HTTPS certificate. Do not touch any other record.
-3. In **Settings → Pages**, set **Custom domain** to `links.botsec.dev`,
-   wait for the DNS check, then tick **Enforce HTTPS**.
-
-The canonical and Open Graph URLs in `index.html` already point at
-`https://links.botsec.dev/`, which is the correct practice while staging.
+The canonical and Open Graph URLs in `index.html` point at
+`https://akzhub.dev/`.
 
 ## Structure
 
