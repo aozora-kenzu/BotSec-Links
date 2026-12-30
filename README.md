@@ -9,10 +9,10 @@ Stroke Rounded icons.
 
 1. Download Apps — https://apps.botsec.dev
 2. GitHub — https://github.com/aozora-kenzu
-3. Website — https://botsec.dev
+3. BotSec API — https://botsec.dev
 4. Temp Mail — https://temp.botsec.dev
 5. My IP — https://myip.botsec.dev
-6. Cronjob — https://cronjob.botsec.dev
+6. Cronjob — https://cron-job.dev
 7. Donate — https://sociabuzz.com/akz_team/tribe
 
 To edit the list, change the `<a class="link-btn">` blocks in `index.html`
