@@ -4,6 +4,8 @@
 
 ### Added
 - Donate link button (Sociabuzz) after the six existing links.
+- KryonWeb Browser link button (kryonweb.akzhub.dev) with the real
+  KryonWeb logo, before the Donate link.
 
 ### Changed
 - Custom domain moved from akzteam.com to akzhub.dev (CNAME file,
