@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "dev.akzhub/google-mcp",
+  "title": "Google MCP Aggregator",
+  "description": "All-in-one Google Workspace MCP endpoint with bring-your-own OAuth: Drive, Gmail, Docs, Sheets, Slides, Calendar, Chat, Tasks, People, and read-only Search Console behind one streamable HTTP MCP server. Setup with the free GoogleMCP portable Windows companion app.",
+  "version": "1.4.0",
+  "websiteUrl": "https://akzhub.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://google-mcp.botsec.dev/mcp",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ]
+    }
+  ]
+}
