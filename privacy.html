@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — GoogleMCP</title>
+<meta name="description" content="Privacy policy for GoogleMCP, the bring-your-own-OAuth Google Workspace MCP aggregator by AKZ Team.">
+<link rel="canonical" href="https://akzhub.dev/privacy">
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta name="theme-color" content="#0d1117">
+<style>
+  body { margin:0; background:#0d1117; color:#e6edf3; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; line-height:1.65; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 72px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.1rem; margin:32px 0 8px; color:#f0f6fc; }
+  p, li { color:#c9d1d9; font-size:.95rem; }
+  a { color:#58a6ff; }
+  .meta { color:#8b949e; font-size:.85rem; }
+  code { background:#161b22; padding:1px 5px; border-radius:4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — GoogleMCP</h1>
+  <p class="meta">AKZ Team · Last updated 31 December 2026</p>
+
+  <p>GoogleMCP is a bring-your-own-OAuth aggregator that exposes Google's
+  official Workspace MCP servers (Drive, Gmail, Docs, Sheets, Slides,
+  Calendar, Chat, Tasks, People) and the official Search Console API through
+  a single MCP endpoint for AI clients. This policy explains what data the
+  service handles and why.</p>
+
+  <h2>Bring your own OAuth</h2>
+  <p>Each user registers their own Google Cloud OAuth client and authorizes
+  only the Google products they choose. GoogleMCP never asks for your Google
+  password. Authorization happens on Google's own sign-in pages, and you can
+  revoke access at any time in your
+  <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Account permissions</a>.</p>
+
+  <h2>What we store</h2>
+  <ul>
+    <li>Your GoogleMCP account email and a hashed password (scrypt), used only
+    so you can recover your record after reinstalling the portable app.</li>
+    <li>Your OAuth client ID, and your client secret plus Google access and
+    refresh tokens, encrypted at rest with AES-256-GCM. Secrets and tokens are
+    never returned by the API and never written to logs.</li>
+    <li>A hash of your GoogleMCP API key (the key itself is shown once).</li>
+  </ul>
+
+  <h2>What we do not store</h2>
+  <p>Content returned by Google APIs — files, emails, documents, calendar
+  events, Search Console data — is passed through to your AI client in
+  response to your requests and is not stored, sold, or shared. We do not use
+  Google user data for advertising, and we do not transfer it to third parties
+  except as necessary to provide the service you requested.</p>
+
+  <h2>Scopes</h2>
+  <p>Scopes are requested only for the products you select in the portable
+  app. Search Console access is read-only
+  (<code>webmasters.readonly</code>).</p>
+
+  <h2>Deleting your data</h2>
+  <p>Deleting your credentials in the portable app removes your stored OAuth
+  client secret and tokens from the server immediately. Revoking access in
+  your Google Account invalidates the tokens on Google's side.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:aozora@botsec.dev">aozora@botsec.dev</a>
+  or via <a href="https://akzhub.dev">akzhub.dev</a>.</p>
+</main>
+</body>
+</html>
