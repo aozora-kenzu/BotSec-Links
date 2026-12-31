@@ -1,0 +1,23 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "identifier": "https://akzhub.dev",
+    "displayName": "AKZ Team",
+    "documentationUrl": "https://akzhub.dev"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:akzhub.dev:mcp:google-mcp",
+      "displayName": "Google MCP Aggregator",
+      "type": "application/mcp-server-card+json",
+      "url": "https://akzhub.dev/.well-known/google-mcp-server-card.json",
+      "description": "All-in-one Google Workspace MCP endpoint with bring-your-own OAuth: Drive, Gmail, Docs, Sheets, Slides, Calendar, Chat, Tasks, People, and read-only Search Console behind one streamable HTTP MCP server.",
+      "representativeQueries": [
+        "connect my Google Drive and Gmail to an AI agent with my own OAuth client",
+        "search my Gmail and read Google Docs through MCP",
+        "check my Search Console properties and search performance through MCP",
+        "one MCP endpoint for Google Workspace tools"
+      ]
+    }
+  ]
+}
